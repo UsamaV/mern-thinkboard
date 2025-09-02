@@ -1,0 +1,23 @@
+# This is the root .gitignore for the project
+
+# ====================
+# Backend (Node.js)
+# ====================
+/backend/node_modules
+/backend/build
+/backend/.env
+
+# ====================
+# Frontend (React)
+# ====================
+/frontend/node_modules
+/frontend/build
+/frontend/dist
+/frontend/.env
+
+# ====================
+# General files to ignore
+# ====================
+.DS_Store
+*.log
+npm-debug.log*
